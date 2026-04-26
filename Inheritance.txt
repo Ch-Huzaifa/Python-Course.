@@ -1,0 +1,59 @@
+<<<<<<<<<<<<<<<<<<<<<  TYPES OF INHERITANCE IN PYTHON >>>>>>>>>>>>>>>>>>>>>
+
+
+Single Inheritance:
+A child class inherits from one parent class to inherit its attributes anf functions.
+
+class Parent:
+    def show(self):
+        print("Parent class")
+
+class Child(Parent):
+    def display(self):
+        print("Child class")
+
+<<<<<<<<<<<<<<<<<<<<     >>>>>>>>>>>>>>>>  
+
+
+
+
+
+Multi-Level Inheritance:
+A class inherits from a child class, forming a chain to inherits its parent and grand parents 
+methods and attributes.
+
+class Grandparent:
+    def show(self):
+        print("Grandparent class")
+
+class Parent(Grandparent):
+    def display(self):
+        print("Parent class")
+
+class Child(Parent):
+    def print_data(self):
+        print("Child class")
+
+<<<<<<<<<<<<<<<<<<<<     >>>>>>>>>>>>>>>> 
+
+
+
+
+
+Multiple Inheritance:
+A class inherits from more than one parent class to inherit all of its parents classes methods 
+and attributes.
+
+class Parent1:
+    def func1(self):
+        print("Parent1 class")
+
+class Parent2:
+    def func2(self):
+        print("Parent2 class")
+
+class Child(Parent1, Parent2):
+    def func3(self):
+        print("Child class")
+
+<<<<<<<<<<<<<<<<<<<<     >>>>>>>>>>>>>>>>         
